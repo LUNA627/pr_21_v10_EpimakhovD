@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">EpimakhovD_pr21_v10</string>
+    <string name="text_welcome">Добро пожаловать!</string>
+    <string name="hint_name">Введите имя</string>
+    <string name="hint_password">Введите пароль</string>
+    <string name="button_enter">Войти</string>
+    <string name="button_reg">Регистрация</string>
+    <string name="hello_user">Привет, пользователь!</string>
+    <string name="info_title_workout">Название тренировки</string>
+    <string name="info_description_workout">Описание тренировки</string>
+    <string name="title_workout">Тренировка</string>
+    <string name="description_workout">Описание</string>
+    <string name="save_workout">Сохранить</string>
+    <string name="full_list">Полный список</string>
+    <string name="workout_text">Здесь будут тренировки...</string>
+    <string name="back_workout_list">Назад</string>
+</resources>
